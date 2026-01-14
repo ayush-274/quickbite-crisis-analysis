@@ -1,0 +1,10 @@
+# Ignore all data files
+data/*
+
+# ...But keep the gitkeep file so the folder structure exists
+!data/.gitkeep
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+.vscode/
